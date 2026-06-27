@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Da Casa",
+  "description": "A modern luxury Indian cafe QR ordering system with elegant digital menus, live order tracking, and a professional merchant analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
